@@ -1,2 +1,2 @@
 ### Documentation
-[[Technical Assignment|/camelCasee/snapchat/wiki/ta]]
+[[Technical Assignment|technical_assignment]]
